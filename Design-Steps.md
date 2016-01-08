@@ -1,0 +1,2 @@
+My new year's resolution in 2016 is to learn a new framework.  Angular 2 was just released, and with the javascript heavy apps that I've built recently, I decided its time to learn something that could simplify the development framework. Since many of the things our team is going to be doing requires real time data, I figure learning Angular could be a segue into learning node.js for those applications. 
+
