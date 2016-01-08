@@ -1,1 +1,1 @@
-I don't know what I'm really going to put here.  Pretty sure my only learning material is going to be https://angular.io/ I guess its good to have a repository of help along the way.  I'll make sure to update it this if I find anything good. 
+See Development and Design Resources.  
