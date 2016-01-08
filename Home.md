@@ -1,1 +1,1 @@
-Welcome to the PLE wiki!
+Welcome to my PLE!  Here I'll be storing my design steps, resources to help in my development process, and learning materials.  The project design specs from what I do this semester will be on github pages for those respective apps.  Live examples of my projects will be available at benjaminmackley.com. 
