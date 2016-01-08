@@ -1,2 +1,4 @@
 My new year's resolution in 2016 is to learn a new framework.  Angular 2 was just released, and with the javascript heavy apps that I've built recently, I decided its time to learn something that could simplify the development framework. Since many of the things our team is going to be doing requires real time data, I figure learning Angular could be a segue into learning node.js for those applications. 
 
+So far, I've already downloaded the angular 2 and went through the tutorial.  It seems very different, and it's going to be hard not using a framework like Django.  Hopefully all of the pitfalls of Django will be easily circumvented.  I hated learning SQL all over again just to work with Django! The forms too... hopefully Angular is more nimble than that while doing the simple stuff easily.  
+
