@@ -1,6 +1,6 @@
 Steps: 
-1 Set up an Angular app 
-2 Set up Firebase 
+1 Set up an Angular app  
+2 Set up Firebase  
 3 Connect something in the Angular app with the Firebase database 
 4 Set up logins with Firebase 
 5 Prototype (Front-End) for viewing a question 
