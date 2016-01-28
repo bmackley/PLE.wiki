@@ -10,4 +10,4 @@ Steps:
 7 Help Tarah integrate front-end content 
 8 LTI integration with one app 
 9 LTI integration with two apps 
-1 Refactor and make it look good and finish Alpha Testing
+10 Refactor and make it look good and finish Alpha Testing
