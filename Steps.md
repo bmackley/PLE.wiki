@@ -1,5 +1,3 @@
-https://github.com/bmackley/PLE/blob/master/README.md
-
 Steps: 
 1 Set up an Angular app 
 2 Set up Firebase 
